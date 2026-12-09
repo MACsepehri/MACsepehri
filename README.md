@@ -11,5 +11,5 @@
     <h3>Working in <a href="https://github.com/LithiumTeam"><span style="color: #8B5CF6">Li-Team</span> organization</a></h3>
 </div>
 <div>
-    <p>Connect with me on telegram : <a href="https://t.me/@MACsepehri">@MACsepehri</a></p>
+    <p>Connect with me on telegram : <a href="https://t.me/MACsepehri">@MACsepehri</a></p>
 </div>
